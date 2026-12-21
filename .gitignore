@@ -1,6 +1,15 @@
+# Secrets — never commit real credentials or sessions
+.env
+.env.*
+!.env.example
 session.json
+
+# Python / env noise
 __pycache__/
 *.pyc
-.env
 venv/
+.venv/
+
+# Local artifacts
+*.zip
 .git/
