@@ -157,5 +157,4 @@ Expected startup output:
 
 ## License
 
-No license specified — all rights reserved by the author unless stated
-otherwise.
+Released under the [MIT License](LICENSE).
