@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img src="assets/hero-v5.svg" alt="Kaustup Dhakal — AI tools, apps and bots" width="100%"/>
+<img src="assets/hero-v6.svg" alt="Kaustup Dhakal — AI tools, apps and bots" width="100%"/>
 
 <br/>
 
