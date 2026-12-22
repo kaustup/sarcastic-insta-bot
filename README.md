@@ -24,11 +24,20 @@ a pure background process designed to run on [Discloud](https://discloud.app).
 - **Pause / resume** — pause the bot so it stops answering mentions; admin
   commands still work while paused.
 - **Self-protecting polling** — cold-start messages are marked seen without
-  replying, replies are rate-limited to one every 2 seconds, failed logins
-  retry every 30s instead of crashing, and a dead session triggers a re-login.
+  replying, replies are rate-limited per thread (default 2s) and images per
+  user (default 30s), failed logins/polls retry with capped exponential
+  backoff instead of hammering Instagram, and a saved session is validated
+  before any password login. Re-login only happens after repeated poll
+  failures — logging in on every error invites account challenges.
 - **Persistent session** — the Instagram session is saved to `session.json`
   in the working directory and reused on restart (Discloud persists files
-  between restarts).
+  between restarts; in Docker it lives on the `/app/data` volume).
+- **Hardened replies/images** — Groq calls have an explicit timeout/retry,
+  inputs are truncated, and replies are hard-capped at 15 words in code.
+  Downloaded images are validated by magic bytes, so an HTML error page
+  can never be posted as a photo.
+- **Graceful shutdown** — SIGINT/SIGTERM cancel the poll loop cleanly
+  (platform restarts/stops don't kill a send mid-flight or leak temp images).
 
 ## How it works
 
@@ -47,15 +56,19 @@ the async poll loop forever.
 ## Project structure
 
 ```
-main.py           # Entry point — asyncio.run(start_listener())
-config.py         # Environment loading and the sarcastic system prompt
-ig_handler.py     # instagrapi client, polling loop, mention detection, owner commands
-ai_handler.py     # Groq roast generation
-image_handler.py  # Pollinations (Flux) image generation
-requirements.txt  # Dependencies (no web framework)
-discloud.config   # Discloud app config
-.env.example      # Template of all environment variables (no real secrets)
-.discloudignore   # Files excluded from Discloud uploads
+main.py             # Entry point — validated config, logging, graceful shutdown
+config.py           # Environment loading (validated/clamped) and the sarcastic system prompt
+ig_handler.py       # instagrapi client, polling loop, mention detection, owner commands
+ai_handler.py       # Groq roast generation
+image_handler.py    # Pollinations (Flux) image generation
+requirements.txt    # Dependencies (no web framework)
+discloud.config     # Discloud app config
+Dockerfile          # Docker image (non-root, session volume, healthcheck)
+docker-compose.yml  # Local/VPS compose deploy (env_file + ./data volume)
+Procfile            # For Procfile-based platforms (Railway/Render/Heroku-style workers)
+.env.example        # Template of all environment variables (no real secrets)
+.discloudignore     # Files excluded from Discloud uploads
+tests/test_bot.py   # Stdlib unittest suite (no network, no credentials needed)
 ```
 
 ## Configuration
@@ -75,11 +88,16 @@ cp .env.example .env
 | `OWNER_USER_ID` | No | `0` | Numeric owner ID; resolved automatically at startup if left `0` |
 | `GROQ_API_KEY` | Yes | — | API key from [Groq Console](https://console.groq.com) |
 | `GROQ_MODEL` | No | `llama-3.3-70b-versatile` | Groq model used for replies |
-| `TARGET_THREADS` | No | `ALL` | Thread selection mode |
-| `POLL_INTERVAL_SEC` | No | `10` | Seconds between DM polls |
+| `POLL_INTERVAL_SEC` | No | `10` (clamped 5–120) | Seconds between DM polls |
+| `THREAD_LIMIT` | No | `10` (1–50) | Threads fetched per poll |
+| `POLL_MSG_LIMIT` | No | `5` (1–20) | Messages fetched per thread per poll |
+| `REPLY_COOLDOWN_SEC` | No | `2` | Per-thread minimum gap between replies |
+| `IMAGE_COOLDOWN_SEC` | No | `30` (`0` disables) | Per-user gap between image generations |
 | `IMAGE_ON` | No | `yes` | Start with image generation enabled |
 | `SESSION_PATH` | No | `./session.json` | Where the instagrapi session is stored |
-| `NEWS_ON` / `NEWS_API_KEY` | No | `no` / `NONE` | Reserved; the news module is currently disabled |
+| `LOG_LEVEL` | No | `INFO` | Python logging level |
+| `SYSTEM_PROMPT` | No | sarcastic default in `config.py` | Override the bot persona without code edits |
+| `HEARTBEAT_PATH` | No | — (disabled) | File touched after each successful poll (Docker healthcheck) |
 
 > **Never commit `.env` or `session.json`.** Both are listed in `.gitignore`.
 > If you ever exposed your Instagram password or Groq key, rotate them first.
@@ -111,11 +129,14 @@ cp .env.example .env   # then edit .env with your real credentials
 python main.py
 ```
 
-Expected startup output:
+The bot fails fast (exit 1) if required env vars are missing — set them
+and let your supervisor/platform restart it. Transient Instagram/Groq
+failures are retried internally with backoff.
 
-```
-[BOT] Starting Instagram bot...
-[ig] logged in as ...
+Run the tests (no network or credentials needed):
+
+```bash
+python -m unittest discover -s tests -v
 ```
 
 ## Deploy on Discloud
@@ -144,14 +165,43 @@ Expected startup output:
 6. **Test** — add the bot account to a group chat, mention it, and confirm
    it replies. From the owner account, try `!health` and `!stats`.
 
+## Deploy with Docker (any VPS / local)
+
+```bash
+cp .env.example .env   # fill in your credentials
+docker compose up -d --build
+docker compose logs -f
+```
+
+- `session.json` persists in `./data` on the host (mounted at `/app/data`),
+  so logins survive container recreation. Never commit `data/` or `.env`.
+- The image runs as a non-root user, and its `HEALTHCHECK` watches the
+  heartbeat file the bot touches after every successful poll
+  (`docker ps` shows `(healthy)` once polling is running).
+- Plain Docker without compose works too, as long as you mount a volume
+  at `/app/data` and pass `--env-file .env`:
+  `docker build -t instabot . && docker run -d --env-file .env -v "$PWD/data:/app/data" instabot`
+
+## Deploy on other platforms
+
+Any platform that runs a `Procfile` worker (Railway, Render, Heroku-style)
+can use the included `Procfile` (`worker: python main.py`). Set the env
+vars from the table above in the platform dashboard, and make sure
+`SESSION_PATH` points at whatever persistent disk/volume the platform
+offers — otherwise the bot re-logs-in (password) after every restart,
+which Instagram may eventually challenge.
+
 ## Notes & limitations
 
 - Discloud free tier RAM is 100 MB (`RAM=100` in `discloud.config`). Chat
   history is already capped at 5 messages per thread; reduce further if you
   hit OOM crashes.
-- No 2FA handling — the bot account must not have 2FA enabled.
-- If Instagram login fails, the bot retries every 30 seconds without exiting;
-  fix the credentials/env vars and it recovers on its own.
+- No 2FA handling — the bot account must not have 2FA enabled (the bot now
+  detects this, and Instagram checkpoint/challenge responses, and logs a
+  clear, actionable error instead of a raw traceback loop).
+- Missing env vars fail fast at startup (exit 1) so misconfiguration is
+  obvious in platform logs; transient Instagram login/poll failures retry
+  internally with capped exponential backoff (5s → 120s).
 - `instagrapi` is an unofficial client: automated use carries a risk of
   Instagram restricting the burner account. Use a throwaway account.
 

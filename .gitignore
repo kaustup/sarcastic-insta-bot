@@ -13,3 +13,5 @@ venv/
 # Local artifacts
 *.zip
 .git/
+data/
+.venv-test/

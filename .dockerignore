@@ -1,0 +1,14 @@
+.git
+.gitignore
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+.env.example
+session.json
+data/
+*.zip
+tests/
+README.md
+LICENSE

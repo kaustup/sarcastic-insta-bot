@@ -1,5 +1,4 @@
 instagrapi==3.0.14
-groq
-python-dotenv
-httpx
-aiofiles
+groq==0.37.1
+python-dotenv==1.2.4
+httpx==0.29.0

@@ -1,0 +1,14 @@
+services:
+  instabot:
+    build: .
+    container_name: instabot
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      # These override .env so the session always lands on the volume,
+      # even if a local .env says SESSION_PATH=session.json.
+      SESSION_PATH: /app/data/session.json
+      HEARTBEAT_PATH: /app/data/heartbeat
+    volumes:
+      - ./data:/app/data
