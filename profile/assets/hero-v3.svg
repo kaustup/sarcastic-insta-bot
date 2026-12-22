@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Kaustup Dhakal — AI tools, apps and bots">
+  <!-- Operator console hero. Static by design: everything visible at load.
+       Palette: graphite ramp + one lime accent (from frameboltz brand). -->
+  <rect x="1" y="1" width="1198" height="418" rx="16" fill="#0c0c10" stroke="#232329" stroke-width="1.5"/>
+
+  <!-- top meta row -->
+  <text x="48" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#8f8f9a">kaustup — portfolio</text>
+  <circle cx="1052" cy="41" r="5" fill="#a3e635">
+    <animate attributeName="opacity" values="1;0.35;1" keyTimes="0;0.5;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1066" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#8f8f9a">Open to collabs</text>
+  <line x1="48" y1="66" x2="1152" y2="66" stroke="#232329" stroke-width="1"/>
+
+  <!-- left: name, role, meta -->
+  <text x="48" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#8f8f9a">Kaustup Dhakal · @kaustup</text>
+  <text x="46" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="72" font-weight="600" fill="#ececf1">Kaustup<tspan fill="#a3e635">.</tspan></text>
+  <text x="48" y="228" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#9a9aa5">I build AI tools, apps and bots</text>
+  <text x="48" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#9a9aa5">that run locally first.</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">
+    <text x="48" y="306" fill="#63636e">website</text>
+    <text x="150" y="306" fill="#ececf1">kaustup.netlify.app</text>
+    <text x="48" y="334" fill="#63636e">github</text>
+    <text x="150" y="334" fill="#ececf1">16 public repos</text>
+    <text x="48" y="362" fill="#63636e">stack</text>
+    <text x="150" y="362" fill="#ececf1">Python · Flutter · React · Docker</text>
+  </g>
+
+  <!-- right: flagship panel (the one rich moment — real projects, all static) -->
+  <rect x="632" y="88" width="520" height="262" rx="12" fill="#101016" stroke="#232329" stroke-width="1"/>
+  <text x="660" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600" fill="#ececf1">Flagship work</text>
+  <text x="1124" y="122" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#63636e">6 projects</text>
+  <line x1="660" y1="136" x2="1124" y2="136" stroke="#232329" stroke-width="1"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="660" y="168" font-size="14" fill="#63636e">01</text>
+    <text x="700" y="168" font-size="17" font-weight="600" fill="#ececf1">ClipForge</text>
+    <text x="812" y="168" font-size="15" fill="#9a9aa5">— AI video clipper</text>
+    <text x="1124" y="168" text-anchor="end" font-size="14" fill="#63636e">Python</text>
+
+    <text x="660" y="202" font-size="14" fill="#63636e">02</text>
+    <text x="700" y="202" font-size="17" font-weight="600" fill="#ececf1">Black JARVIS</text>
+    <text x="856" y="202" font-size="15" fill="#9a9aa5">— voice assistant</text>
+    <text x="1124" y="202" text-anchor="end" font-size="14" fill="#63636e">Python</text>
+
+    <text x="660" y="236" font-size="14" fill="#63636e">03</text>
+    <text x="700" y="236" font-size="17" font-weight="600" fill="#ececf1">Swar</text>
+    <text x="760" y="236" font-size="15" fill="#9a9aa5">— offline tuner</text>
+    <text x="1124" y="236" text-anchor="end" font-size="14" fill="#63636e">Flutter</text>
+
+    <text x="660" y="270" font-size="14" fill="#63636e">04</text>
+    <text x="700" y="270" font-size="17" font-weight="600" fill="#ececf1">Instabot</text>
+    <text x="802" y="270" font-size="15" fill="#9a9aa5">— sarcastic DM bot</text>
+    <text x="1124" y="270" text-anchor="end" font-size="14" fill="#63636e">Python</text>
+
+    <text x="660" y="304" font-size="14" fill="#63636e">05</text>
+    <text x="700" y="304" font-size="17" font-weight="600" fill="#ececf1">TimeSuite</text>
+    <text x="816" y="304" font-size="15" fill="#9a9aa5">— Windows time desk</text>
+    <text x="1124" y="304" text-anchor="end" font-size="14" fill="#63636e">Python</text>
+
+    <text x="660" y="338" font-size="14" fill="#63636e">06</text>
+    <text x="700" y="338" font-size="17" font-weight="600" fill="#ececf1">frameboltz</text>
+    <text x="824" y="338" font-size="15" fill="#9a9aa5">— game agency site</text>
+    <text x="1124" y="338" text-anchor="end" font-size="14" fill="#63636e">React</text>
+  </g>
+</svg>

@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img src="assets/hero.svg" alt="Kaustup Dhakal — AI tools, apps and bots" width="100%"/>
+<img src="assets/hero-v3.svg" alt="Kaustup Dhakal — AI tools, apps and bots" width="100%"/>
 
 <br/>
 
@@ -17,7 +17,7 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider-v3.svg" width="100%" alt=""/>
 
 ## `$ whoami`
 
@@ -116,7 +116,7 @@ A personal time desk for Windows — today's classes, clocks, timers, alarms, fo
 
 **Forks I keep & build on:** [Portable-AI-USB](https://github.com/kaustup/Portable-AI-USB) (offline AI from a USB drive · Ollama + Llama 3) · [everything-claude-code](https://github.com/kaustup/everything-claude-code) (Claude Code configs, agents & skills) · [GodMode](https://github.com/kaustup/GodMode) (AI chat browser) · [Sophia-AI-Assistant](https://github.com/kaustup/Sophia-AI-Assistant) (voice desktop assistant) · [Subway_Surfer_WebGL](https://github.com/kaustup/Subway_Surfer_WebGL)
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider-v3.svg" width="100%" alt=""/>
 
 ## Stack
 
@@ -152,7 +152,7 @@ A personal time desk for Windows — today's classes, clocks, timers, alarms, fo
 
 <sub><i>Rendered from the contribution graph by GitHub Actions (`.github/workflows/snake.yml`), refreshed every 12 hours.</i></sub>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider-v3.svg" width="100%" alt=""/>
 
 ## Current state
 
