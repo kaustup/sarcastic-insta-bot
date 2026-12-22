@@ -47,7 +47,7 @@
   <circle cx="42" cy="42" r="9" fill="#ff5f57"/>
   <circle cx="72" cy="42" r="9" fill="#febc2e"/>
   <circle cx="102" cy="42" r="9" fill="#28c840"/>
-  <text x="130" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#64748b">kaustup@github: ~/instabot — zsh</text>
+  <text x="130" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#64748b">kaustup@github: ~/all-my-projects — zsh</text>
   <text x="1150" y="48" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#22d3ee">● ONLINE</text>
 
   <!-- glitch title -->
@@ -84,7 +84,7 @@
       <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.3;0.36;1" dur="9s" repeatCount="indefinite"/>
     </g>
     <g opacity="0">
-      <text x="74" y="316" fill="#f0abfc">&gt; instabot // polls DMs. roasts mentions. generates images. no mercy.</text>
+      <text x="74" y="316" fill="#f0abfc">&gt; clipforge · jarvis · instabot · swar · timesuite</text>
       <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.42;0.48;1" dur="9s" repeatCount="indefinite"/>
     </g>
     <g opacity="0">
@@ -93,7 +93,7 @@
       <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.58;0.64;1" dur="9s" repeatCount="indefinite"/>
     </g>
     <g opacity="0">
-      <text x="74" y="382" fill="#4ade80">&gt; ✓ live — Discloud / Docker / Railway</text>
+      <text x="74" y="382" fill="#4ade80">&gt; ✓ live — PC · mobile · web · github.io</text>
       <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.7;0.76;1" dur="9s" repeatCount="indefinite"/>
     </g>
   </g>
