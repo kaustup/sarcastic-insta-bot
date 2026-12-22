@@ -15,7 +15,7 @@
 
 <br/>
 
-<a href="https://kaustup.github.io/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_KAUSTUP.GITHUB.IO-05070d?style=for-the-badge&logo=githubpages&logoColor=22d3ee" alt="My website"/></a>
+<a href="https://kaustup.netlify.app/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_KAUSTUP.NETLIFY.APP-05070d?style=for-the-badge&logo=netlify&logoColor=22d3ee" alt="My website"/></a>
 <a href="https://github.com/kaustup?tab=repositories"><img src="https://img.shields.io/badge/16_PUBLIC_REPOS-a855f7?style=for-the-badge&logo=github&logoColor=fff" alt="All repositories"/></a>
 <img src="https://komarev.com/ghpvc/?username=kaustup&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="profile views"/>
 
@@ -29,7 +29,7 @@
 const kaustup = {
   name:     "Kaustup Dhakal",
   handle:   "kaustup",
-  website:  "https://kaustup.github.io",
+  website:  "https://kaustup.netlify.app",
   builds:   ["ClipForge — AI video clipper", "Black JARVIS — voice assistant",
              "instabot — sarcastic DM bot", "Swar — offline tuner app",
              "TimeSuite — Windows time desk", "frameboltz — game agency site"],
@@ -114,7 +114,7 @@ A personal time desk for Windows — today's classes, clocks, timers, alarms, fo
 | [**sarcastic-insta-bot**](https://github.com/kaustup/sarcastic-insta-bot) | Instagram DM bot with sarcastic Groq roasts + image gen | Python | |
 | [**swar-app**](https://github.com/kaustup/swar-app) | Swar — 100% offline guitar & bansuri tuner (Nepal) | Flutter · Dart | 2 |
 | [**clock**](https://github.com/kaustup/clock) | TimeSuite 4.0 — Windows time desk: classes, timers, focus | Python · PySide6 | 1 |
-| [**kaustup.github.io**](https://github.com/kaustup/kaustup.github.io) → [🌐 live site](https://kaustup.github.io/) | About-me website | HTML | |
+| [**kaustup.github.io**](https://github.com/kaustup/kaustup.github.io) → [🌐 **kaustup.netlify.app**](https://kaustup.netlify.app/) | Portfolio website | HTML | |
 | [**black-jarvis-2.0**](https://github.com/kaustup/black-jarvis-2.0) | Black JARVIS 2.0 — next iteration, in progress | JavaScript | |
 | [**mad-island-open-access**](https://github.com/kaustup/mad-island-open-access) | Mad Island — survival adventure game page | — | |
 
@@ -166,12 +166,12 @@ A personal time desk for Windows — today's classes, clocks, timers, alarms, fo
 | 🌱 Exploring | Gemini Live agents, Whisper pipelines, scroll-driven web experiences |
 | 🤝 Open to | Collabs on AI tools, apps & bots |
 | 💬 Ask me about | ClipForge, JARVIS, instagrapi, Flutter offline apps, GSAP sites |
-| 🌐 Website | [**kaustup.github.io**](https://kaustup.github.io/) |
+| 🌐 Website | [**kaustup.netlify.app**](https://kaustup.netlify.app/) |
 | ⚡ Fun fact | My Instagram bot's replies are hard-capped at 15 words in code. Ruthless but disciplined. |
 
 <div align="center">
 
-<a href="https://kaustup.github.io/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_VISIT_MY_WEBSITE-00B4AB?style=for-the-badge&logo=githubpages&logoColor=fff" alt="Visit my website"/></a>
+<a href="https://kaustup.netlify.app/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_VISIT_MY_WEBSITE-00B4AB?style=for-the-badge&logo=netlify&logoColor=fff" alt="Visit my website"/></a>
 <a href="https://github.com/kaustup?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_16_REPOS-a855f7?style=for-the-badge&logo=github&logoColor=fff" alt="Explore repos"/></a>
 
 <br/><br/>
