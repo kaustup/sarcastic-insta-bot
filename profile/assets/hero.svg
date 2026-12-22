@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Kaustup - framebolt terminal">
+  <defs>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="45%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#ff2ea6"/>
+      <animate attributeName="x1" values="0%;30%;0%" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;70%;100%" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#ff2ea6"/>
+      <animate attributeName="x1" values="0%;20%;0%" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;80%;100%" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00e5ff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#ff2ea6"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1e293b" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+    <radialGradient id="glow" cx="82%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#00e5ff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="416" rx="22" fill="#05070d"/>
+  <rect x="2" y="2" width="1196" height="416" rx="22" fill="url(#grid)"/>
+  <rect x="2" y="2" width="1196" height="416" rx="22" fill="url(#glow)"/>
+  <rect x="2" y="2" width="1196" height="416" rx="22" fill="none" stroke="url(#borderGrad)" stroke-width="2.5"/>
+
+  <!-- moving scanline -->
+  <rect x="0" y="-80" width="1200" height="80" fill="url(#scan)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 500" dur="7s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- window chrome -->
+  <circle cx="42" cy="42" r="9" fill="#ff5f57"/>
+  <circle cx="72" cy="42" r="9" fill="#febc2e"/>
+  <circle cx="102" cy="42" r="9" fill="#28c840"/>
+  <text x="130" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#64748b">framebolt@github: ~/instabot — zsh</text>
+  <text x="1150" y="48" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#22d3ee">● ONLINE</text>
+
+  <!-- glitch title -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="800" letter-spacing="2">
+    <text x="54" y="138" font-size="64" fill="#ff2ea6" opacity="0.55">KAUSTUP
+      <animateTransform attributeName="transform" type="translate" values="0 0;3 0;-3 1;0 0;0 0" keyTimes="0;0.04;0.08;0.12;1" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.55;0.55;0;0.55;0.55" keyTimes="0;0.04;0.08;0.12;1" dur="3.2s" repeatCount="indefinite"/>
+    </text>
+    <text x="50" y="138" font-size="64" fill="#00e5ff" opacity="0.55">KAUSTUP
+      <animateTransform attributeName="transform" type="translate" values="0 0;-3 0;3 -1;0 0;0 0" keyTimes="0;0.04;0.08;0.12;1" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.55;0.55;0;0.55;0.55" keyTimes="0;0.04;0.08;0.12;1" dur="3.2s" repeatCount="indefinite"/>
+    </text>
+    <text x="52" y="138" font-size="64" fill="url(#titleGrad)">KAUSTUP</text>
+  </g>
+  <text x="54" y="172" font-family="ui-monospace, monospace" font-size="17" letter-spacing="4" fill="#94a3b8">@FRAMEBOLT</text>
+  <rect x="230" y="158" width="12" height="18" fill="#22d3ee">
+    <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- terminal lines, appear one by one -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">
+    <g opacity="0">
+      <text x="54" y="222" fill="#22d3ee">$</text>
+      <text x="74" y="222" fill="#e2e8f0">whoami</text>
+      <animate attributeName="opacity" values="0;1;1" keyTimes="0;0.08;1" dur="9s" repeatCount="indefinite"/>
+    </g>
+    <g opacity="0">
+      <text x="74" y="250" fill="#94a3b8">&gt; builder of sarcastic bots &amp; unhinged automations</text>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.14;0.2;1" dur="9s" repeatCount="indefinite"/>
+    </g>
+    <g opacity="0">
+      <text x="54" y="288" fill="#22d3ee">$</text>
+      <text x="74" y="288" fill="#e2e8f0">cat featured.conf</text>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.3;0.36;1" dur="9s" repeatCount="indefinite"/>
+    </g>
+    <g opacity="0">
+      <text x="74" y="316" fill="#f0abfc">&gt; instabot // polls DMs. roasts mentions. generates images. no mercy.</text>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.42;0.48;1" dur="9s" repeatCount="indefinite"/>
+    </g>
+    <g opacity="0">
+      <text x="54" y="354" fill="#22d3ee">$</text>
+      <text x="74" y="354" fill="#e2e8f0">./deploy --chaos</text>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.58;0.64;1" dur="9s" repeatCount="indefinite"/>
+    </g>
+    <g opacity="0">
+      <text x="74" y="382" fill="#4ade80">&gt; ✓ live — Discloud / Docker / Railway</text>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.7;0.76;1" dur="9s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- equalizer, right side -->
+  <g fill="url(#barGrad)" opacity="0.9">
+    <rect x="960" y="310" width="14" height="40" rx="4"><animate attributeName="height" values="24;64;24" dur="1.1s" repeatCount="indefinite"/><animate attributeName="y" values="326;286;326" dur="1.1s" repeatCount="indefinite"/></rect>
+    <rect x="986" y="310" width="14" height="40" rx="4"><animate attributeName="height" values="58;20;58" dur="0.9s" begin="-0.2s" repeatCount="indefinite"/><animate attributeName="y" values="292;330;292" dur="0.9s" begin="-0.2s" repeatCount="indefinite"/></rect>
+    <rect x="1012" y="310" width="14" height="40" rx="4"><animate attributeName="height" values="18;72;18" dur="1.3s" begin="-0.4s" repeatCount="indefinite"/><animate attributeName="y" values="332;278;332" dur="1.3s" begin="-0.4s" repeatCount="indefinite"/></rect>
+    <rect x="1038" y="310" width="14" height="40" rx="4"><animate attributeName="height" values="48;26;48" dur="1s" begin="-0.1s" repeatCount="indefinite"/><animate attributeName="y" values="302;324;302" dur="1s" begin="-0.1s" repeatCount="indefinite"/></rect>
+    <rect x="1064" y="310" width="14" height="40" rx="4"><animate attributeName="height" values="22;60;22" dur="1.2s" begin="-0.5s" repeatCount="indefinite"/><animate attributeName="y" values="328;290;328" dur="1.2s" begin="-0.5s" repeatCount="indefinite"/></rect>
+    <rect x="1090" y="310" width="14" height="40" rx="4"><animate attributeName="height" values="66;30;66" dur="0.95s" begin="-0.3s" repeatCount="indefinite"/><animate attributeName="y" values="284;320;284" dur="0.95s" begin="-0.3s" repeatCount="indefinite"/></rect>
+    <rect x="1116" y="310" width="14" height="40" rx="4"><animate attributeName="height" values="28;70;28" dur="1.15s" begin="-0.6s" repeatCount="indefinite"/><animate attributeName="y" values="322;280;322" dur="1.15s" begin="-0.6s" repeatCount="indefinite"/></rect>
+  </g>
+  <text x="1045" y="374" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" letter-spacing="3" fill="#64748b">PYTHON · AI · BOTS</text>
+</svg>
