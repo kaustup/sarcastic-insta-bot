@@ -1,6 +1,6 @@
 # Contribution-grid snake — copy this file to YOUR profile repo at:
 #   .github/workflows/snake.yml
-# (i.e. github.com/framebolt/framebolt → Settings-proof, no setup beyond enabling Actions)
+# (i.e. github.com/kaustup/kaustup → Settings-proof, no setup beyond enabling Actions)
 name: Generate Snake
 
 on:

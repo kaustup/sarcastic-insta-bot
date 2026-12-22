@@ -1,9 +1,9 @@
 <!--
   ══════════════════════════════════════════════════════════════════
   PROFILE README — copy this file into your profile repo:
-      github.com/framebolt/framebolt   (repo name = your username)
+      github.com/kaustup/kaustup   (repo name = your username)
   Also copy:  assets/  and  .github/workflows/snake.yml
-  If your username is not "framebolt", find-replace framebolt → YOUR_USERNAME.
+  If your username is not "kaustup", find-replace kaustup → YOUR_USERNAME.
   Full steps: SETUP.md
   ══════════════════════════════════════════════════════════════════
 -->
@@ -14,7 +14,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=22D3EE&center=true&vCenter=true&width=1000&lines=Building+sarcastic+AI+bots+that+actually+run+24%2F7;Polling+DMs.+Roasting+mentions.+Generating+images.;Python+%C2%B7+Groq+%C2%B7+Docker+%C2%B7+zero+mercy" alt="Typing SVG"/>
 
-<img src="https://komarev.com/ghpvc/?username=framebolt&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="profile views"/>
+<img src="https://komarev.com/ghpvc/?username=kaustup&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="profile views"/>
 
 </div>
 
@@ -24,7 +24,7 @@
 
 ```ts
 const kaustup = {
-  handle:   "framebolt",
+  handle:   "kaustup",
   builds:   ["AI bots", "chat automation", "unhinged side-projects"],
   stacks:   ["Python", "Groq / LLM APIs", "instagrapi", "Docker", "Discloud"],
   beliefs:  "a bot should be fast, sarcastic, and impossible to kill",
@@ -64,8 +64,8 @@ const kaustup = {
 
 ### 📌 Featured hit
 
-<a href="https://github.com/framebolt/instabot">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=framebolt&repo=instabot&theme=tokyonight&hide_border=true&bg_color=05070d&title_color=22d3ee&text_color=94a3b8&icon_color=f0abfc" alt="instabot repo"/>
+<a href="https://github.com/kaustup/instabot">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=kaustup&repo=instabot&theme=tokyonight&hide_border=true&bg_color=05070d&title_color=22d3ee&text_color=94a3b8&icon_color=f0abfc" alt="instabot repo"/>
 </a>
 
 </td>
@@ -78,15 +78,15 @@ const kaustup = {
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=framebolt&show_icons=true&theme=tokyonight&hide_border=true&bg_color=05070d&title_color=22d3ee&icon_color=f0abfc&text_color=e2e8f0&count_private=true" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=framebolt&theme=tokyonight&hide_border=true&background=05070d&stroke=00000000&ring=22d3ee&fire=f0abfc&currStreakLabel=22d3ee" alt="GitHub streak"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=kaustup&show_icons=true&theme=tokyonight&hide_border=true&bg_color=05070d&title_color=22d3ee&icon_color=f0abfc&text_color=e2e8f0&count_private=true" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=kaustup&theme=tokyonight&hide_border=true&background=05070d&stroke=00000000&ring=22d3ee&fire=f0abfc&currStreakLabel=22d3ee" alt="GitHub streak"/>
 
 </div>
 
 ## 🐍 Watch it eat my contributions
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/framebolt/framebolt/output/github-contribution-grid-snake.svg" alt="Contribution snake"/>
+  <img src="https://raw.githubusercontent.com/kaustup/kaustup/output/github-contribution-grid-snake.svg" alt="Contribution snake"/>
 </div>
 
 <sub><i>Snake renders via GitHub Actions (`.github/workflows/snake.yml`). First run takes a few minutes — see SETUP.md.</i></sub>
@@ -105,10 +105,10 @@ const kaustup = {
 
 <div align="center">
 
-<a href="https://github.com/framebolt/instabot">
+<a href="https://github.com/kaustup/instabot">
   <img src="https://img.shields.io/badge/▶_TRY_INSTABOT-00B4AB?style=for-the-badge&logo=instagram&logoColor=fff" alt="Try instabot"/>
 </a>
-<a href="https://github.com/framebolt?tab=repositories">
+<a href="https://github.com/kaustup?tab=repositories">
   <img src="https://img.shields.io/badge/EXPLORE_MY_REPOS-a855f7?style=for-the-badge&logo=github&logoColor=fff" alt="Explore repos"/>
 </a>
 

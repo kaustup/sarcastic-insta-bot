@@ -5,20 +5,19 @@ your username**. This folder is everything you need.
 
 ## 1. Create the profile repo
 
-- New repo → name it **exactly your username** (e.g. `framebolt/framebolt`
-  — or `kaustup/kaustup` if that's your GitHub login). Public.
+- New repo → name it **exactly your username** (`kaustup/kaustup`). Public.
 - GitHub shows a banner on the create page ("You are creating a special
   repository") when you get the name right.
 
-## 2. Fix the username everywhere (only if yours isn't `framebolt`)
+## 2. Fix the username everywhere (only if yours isn't `kaustup`)
 
-Find-replace `framebolt` → your username in:
+Find-replace `kaustup` → your username in:
 
 - `README.md` (stats cards, streak, snake image, views counter, links)
 - The snake image URL: `raw.githubusercontent.com/<user>/<user>/output/...`
 
 The hero/divider SVGs are self-contained art — no username lookup — but the
-title inside `assets/hero.svg` says `KAUSTUP @FRAMEBOLT`. Edit those two
+title inside `assets/hero.svg` says `KAUSTUP @KAUSTUP`. Edit those two
 text nodes if you want different branding.
 
 ## 3. Copy the files into the profile repo
