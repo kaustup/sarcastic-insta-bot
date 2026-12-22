@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img src="assets/hero-v3.svg" alt="Kaustup Dhakal — AI tools, apps and bots" width="100%"/>
+<img src="assets/hero-v4.svg" alt="Kaustup Dhakal — AI tools, apps and bots" width="100%"/>
 
 <br/>
 
@@ -91,12 +91,12 @@ A personal time desk for Windows — today's classes, clocks, timers, alarms, fo
 
 <div align="center">
 
-<a href="https://github.com/kaustup/clipforge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kaustup&repo=clipforge&theme=tokyonight&hide_border=true&bg_color=101016&title_color=ececf1&text_color=9a9aa5&icon_color=a3e635" alt="ClipForge"/></a>
-<a href="https://github.com/kaustup/frameboltz-gamecompany"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kaustup&repo=frameboltz-gamecompany&theme=tokyonight&hide_border=true&bg_color=101016&title_color=ececf1&text_color=9a9aa5&icon_color=a3e635" alt="frameboltz"/></a>
-<a href="https://github.com/kaustup/black-jarvis-1.0"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kaustup&repo=black-jarvis-1.0&theme=tokyonight&hide_border=true&bg_color=101016&title_color=ececf1&text_color=9a9aa5&icon_color=a3e635" alt="Black JARVIS"/></a>
-<a href="https://github.com/kaustup/swar-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kaustup&repo=swar-app&theme=tokyonight&hide_border=true&bg_color=101016&title_color=ececf1&text_color=9a9aa5&icon_color=a3e635" alt="Swar"/></a>
-<a href="https://github.com/kaustup/sarcastic-insta-bot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kaustup&repo=sarcastic-insta-bot&theme=tokyonight&hide_border=true&bg_color=101016&title_color=ececf1&text_color=9a9aa5&icon_color=a3e635" alt="Sarcastic Insta Bot"/></a>
-<a href="https://github.com/kaustup/clock"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kaustup&repo=clock&theme=tokyonight&hide_border=true&bg_color=101016&title_color=ececf1&text_color=9a9aa5&icon_color=a3e635" alt="TimeSuite clock"/></a>
+<a href="https://github.com/kaustup/clipforge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kaustup&repo=clipforge&theme=tokyonight&hide_border=true&bg_color=101016&title_color=ff9f43&text_color=9a9aa5&icon_color=ff9f43" alt="ClipForge"/></a>
+<a href="https://github.com/kaustup/frameboltz-gamecompany"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kaustup&repo=frameboltz-gamecompany&theme=tokyonight&hide_border=true&bg_color=101016&title_color=c084fc&text_color=9a9aa5&icon_color=c084fc" alt="frameboltz"/></a>
+<a href="https://github.com/kaustup/black-jarvis-1.0"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kaustup&repo=black-jarvis-1.0&theme=tokyonight&hide_border=true&bg_color=101016&title_color=38bdf8&text_color=9a9aa5&icon_color=38bdf8" alt="Black JARVIS"/></a>
+<a href="https://github.com/kaustup/swar-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kaustup&repo=swar-app&theme=tokyonight&hide_border=true&bg_color=101016&title_color=34d399&text_color=9a9aa5&icon_color=34d399" alt="Swar"/></a>
+<a href="https://github.com/kaustup/sarcastic-insta-bot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kaustup&repo=sarcastic-insta-bot&theme=tokyonight&hide_border=true&bg_color=101016&title_color=f472b6&text_color=9a9aa5&icon_color=f472b6" alt="Sarcastic Insta Bot"/></a>
+<a href="https://github.com/kaustup/clock"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kaustup&repo=clock&theme=tokyonight&hide_border=true&bg_color=101016&title_color=818cf8&text_color=9a9aa5&icon_color=818cf8" alt="TimeSuite clock"/></a>
 
 </div>
 
@@ -121,25 +121,25 @@ A personal time desk for Windows — today's classes, clocks, timers, alarms, fo
 ## Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Python-101016?style=flat-square&logo=python&logoColor=ececf1"/>
-  <img src="https://img.shields.io/badge/Flutter-101016?style=flat-square&logo=flutter&logoColor=ececf1"/>
-  <img src="https://img.shields.io/badge/React-101016?style=flat-square&logo=react&logoColor=ececf1"/>
-  <img src="https://img.shields.io/badge/Vite-101016?style=flat-square&logo=vite&logoColor=ececf1"/>
-  <img src="https://img.shields.io/badge/GSAP-101016?style=flat-square&logo=greensock&logoColor=ececf1"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=fff"/>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=fff"/>
+  <img src="https://img.shields.io/badge/React-05070d?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=fff"/>
+  <img src="https://img.shields.io/badge/GSAP-88ce02?style=flat-square&logo=greensock&logoColor=000"/>
 </p>
 <p>
-  <img src="https://img.shields.io/badge/Groq-101016?style=flat-square&logoColor=ececf1"/>
-  <img src="https://img.shields.io/badge/Gemini_Live-101016?style=flat-square&logo=googlegemini&logoColor=ececf1"/>
+  <img src="https://img.shields.io/badge/Groq-000000?style=flat-square&logoColor=F55036"/>
+  <img src="https://img.shields.io/badge/Gemini_Live-05070d?style=flat-square&logo=googlegemini&logoColor=8E75B2"/>
   <img src="https://img.shields.io/badge/Whisper+%26_ffmpeg-101016?style=flat-square&logoColor=ececf1"/>
-  <img src="https://img.shields.io/badge/Docker-101016?style=flat-square&logo=docker&logoColor=ececf1"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-101016?style=flat-square&logo=githubactions&logoColor=ececf1"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=fff"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=fff"/>
 </p>
 
 ## GitHub numbers
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=kaustup&show_icons=true&theme=tokyonight&hide_border=true&bg_color=101016&title_color=ececf1&icon_color=a3e635&text_color=9a9aa5&count_private=true" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=kaustup&show_icons=true&theme=tokyonight&hide_border=true&bg_color=101016&title_color=a3e635&icon_color=a3e635&text_color=9a9aa5&count_private=true" alt="GitHub stats"/>
 <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=kaustup&theme=tokyonight&hide_border=true&background=101016&stroke=232329&ring=a3e635&fire=a3e635&currStreakLabel=a3e635" alt="GitHub streak"/>
 
 </div>
